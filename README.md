@@ -15,7 +15,7 @@ Official help: https://docs.github.com/en/pages/quickstart
 ## Before publishing
 
 - Verify the date and nine organizer names/affiliations against the accepted proposal and any subsequent changes.
-- Confirm that Qiaoqiao Ren's institutional email may serve as the public workshop contact.
+- Confirm which contact address may be published for workshop enquiries.
 - Replace TBA dates and submission-platform details once agreed. No submission is collected by this static page.
 - Add confirmed invited speakers only after approval. No speaker photos or names are included in this draft; organizer initials are intentional placeholders for approved portraits.
 - Finalize the format (including remote participation, if any), room, schedule, review instructions, and publication/archiving terms before advertising.
